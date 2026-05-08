@@ -1,0 +1,696 @@
+{
+  "extension_path": "C:\\Users\\10525\\Downloads\\uBOL-home-main\\uBOL-home-main\\chromium",
+  "manifest_path": "C:\\Users\\10525\\Downloads\\uBOL-home-main\\uBOL-home-main\\chromium\\manifest.json",
+  "manifest_summary": {
+    "manifest_version": 3,
+    "name": "__MSG_extName__",
+    "version": "2026.323.2044",
+    "description": "__MSG_extShortDesc__",
+    "permissions": [
+      "activeTab",
+      "declarativeNetRequest",
+      "scripting",
+      "storage"
+    ],
+    "host_permissions": [
+      "<all_urls>"
+    ],
+    "has_background": true,
+    "background_type": "service_worker",
+    "has_popup": true,
+    "default_popup": "popup.html",
+    "has_content_scripts": false,
+    "content_script_count": 0,
+    "has_web_accessible_resources": true
+  },
+  "structural_features": {
+    "js_file_count": 331,
+    "js_files_scanned": [
+      "action.js",
+      "admin.js",
+      "arglist-parser.js",
+      "background.js",
+      "backup-restore.js",
+      "config.js",
+      "dashboard.js",
+      "debug.js",
+      "develop.js",
+      "dnr-editor.js",
+      "dnr-parser.js",
+      "dom.js",
+      "ext-compat.js",
+      "ext-utils.js",
+      "ext.js",
+      "fa-icons.js",
+      "fetch.js",
+      "filter-lists.js",
+      "filter-manager-ui.js",
+      "filter-manager.js",
+      "i18n.js",
+      "jsonpath.js",
+      "matched-rules.js",
+      "mode-editor.js",
+      "mode-manager.js",
+      "mode-parser.js",
+      "picker-ui.js",
+      "popup.js",
+      "prevent-popup.js",
+      "punycode.js",
+      "redirect-resources.js",
+      "report.js",
+      "ro-dnr-editor.js",
+      "ruleset-manager.js",
+      "rw-dnr-editor.js",
+      "scripting-manager.js",
+      "settings.js",
+      "static-filtering-parser.js",
+      "strictblock.js",
+      "theme.js",
+      "tool-overlay-ui.js",
+      "troubleshooting.js",
+      "ubo-parser.js",
+      "unpicker-ui.js",
+      "urlskip.js",
+      "utils.js",
+      "zapper-ui.js",
+      "css-api.js",
+      "css-generic.js",
+      "css-procedural-api.js",
+      "css-procedural.js",
+      "css-specific.js",
+      "css-user-terminate.js",
+      "css-user.js",
+      "isolated-api.js",
+      "picker.js",
+      "prevent-popup-target.js",
+      "prevent-popup.js",
+      "tool-overlay.js",
+      "toolbar-icon.js",
+      "unpicker.js",
+      "zapper.js",
+      "cm6.bundle.ubol.min.js",
+      "css-tree.js",
+      "adguard-mobile.js",
+      "alb-0.js",
+      "annoyances-ai.js",
+      "annoyances-cookies.js",
+      "annoyances-notifications.js",
+      "annoyances-others.js",
+      "annoyances-overlays.js",
+      "annoyances-social.js",
+      "annoyances-widgets.js",
+      "ara-0.js",
+      "bgr-0.js",
+      "chn-0.js",
+      "cze-0.js",
+      "deu-0.js",
+      "easylist.js",
+      "easyprivacy.js",
+      "est-0.js",
+      "fin-0.js",
+      "fra-0.js",
+      "grc-0.js",
+      "hrv-0.js",
+      "hun-0.js",
+      "idn-0.js",
+      "ind-0.js",
+      "irn-0.js",
+      "isr-0.js",
+      "ita-0.js",
+      "jpn-1.js",
+      "kor-1.js",
+      "ltu-0.js",
+      "lva-0.js",
+      "mkd-0.js",
+      "nld-0.js",
+      "nor-0.js",
+      "pol-0.js",
+      "rou-1.js",
+      "rus-0.js",
+      "rus-1.js",
+      "spa-0.js",
+      "spa-1.js",
+      "svn-0.js",
+      "swe-1.js",
+      "tha-0.js",
+      "tur-0.js",
+      "ublock-badware.js",
+      "ublock-filters.js",
+      "ubol-tests.js",
+      "ukr-0.js",
+      "vie-1.js",
+      "adguard-mobile.js",
+      "annoyances-others.js",
+      "ara-0.js",
+      "chn-0.js",
+      "deu-0.js",
+      "easylist.js",
+      "fra-0.js",
+      "hun-0.js",
+      "idn-0.js",
+      "ind-0.js",
+      "irn-0.js",
+      "isr-0.js",
+      "ita-0.js",
+      "jpn-1.js",
+      "ltu-0.js",
+      "lva-0.js",
+      "nld-0.js",
+      "nor-0.js",
+      "pol-0.js",
+      "rou-1.js",
+      "rus-0.js",
+      "spa-0.js",
+      "spa-1.js",
+      "svn-0.js",
+      "swe-1.js",
+      "tha-0.js",
+      "tur-0.js",
+      "ublock-badware.js",
+      "ublock-filters.js",
+      "ukr-0.js",
+      "vie-1.js",
+      "adguard-mobile.js",
+      "alb-0.js",
+      "annoyances-ai.js",
+      "annoyances-cookies.js",
+      "annoyances-notifications.js",
+      "annoyances-others.js",
+      "annoyances-overlays.js",
+      "annoyances-social.js",
+      "ara-0.js",
+      "chn-0.js",
+      "cze-0.js",
+      "deu-0.js",
+      "easylist.js",
+      "easyprivacy.js",
+      "est-0.js",
+      "fin-0.js",
+      "fra-0.js",
+      "grc-0.js",
+      "hrv-0.js",
+      "hun-0.js",
+      "idn-0.js",
+      "ind-0.js",
+      "irn-0.js",
+      "isl-0.js",
+      "isr-0.js",
+      "ita-0.js",
+      "jpn-1.js",
+      "kor-1.js",
+      "ltu-0.js",
+      "lva-0.js",
+      "mkd-0.js",
+      "nld-0.js",
+      "nor-0.js",
+      "pol-0.js",
+      "rou-1.js",
+      "rus-0.js",
+      "rus-1.js",
+      "spa-0.js",
+      "spa-1.js",
+      "svn-0.js",
+      "swe-1.js",
+      "tha-0.js",
+      "tur-0.js",
+      "ublock-badware.js",
+      "ublock-filters.js",
+      "ubol-tests.js",
+      "ukr-0.js",
+      "vie-1.js",
+      "adguard-mobile.js",
+      "annoyances-cookies.js",
+      "annoyances-notifications.js",
+      "annoyances-others.js",
+      "annoyances-overlays.js",
+      "annoyances-social.js",
+      "chn-0.js",
+      "cze-0.js",
+      "easyprivacy.js",
+      "fin-0.js",
+      "fra-0.js",
+      "hun-0.js",
+      "idn-0.js",
+      "irn-0.js",
+      "jpn-1.js",
+      "kor-1.js",
+      "nld-0.js",
+      "pol-0.js",
+      "rou-1.js",
+      "rus-0.js",
+      "rus-1.js",
+      "spa-1.js",
+      "swe-1.js",
+      "tha-0.js",
+      "tur-0.js",
+      "ublock-experimental.js",
+      "ublock-filters.js",
+      "ukr-0.js",
+      "adguard-mobile.js",
+      "annoyances-cookies.js",
+      "annoyances-notifications.js",
+      "annoyances-others.js",
+      "annoyances-overlays.js",
+      "chn-0.js",
+      "cze-0.js",
+      "easyprivacy.js",
+      "est-0.js",
+      "fin-0.js",
+      "fra-0.js",
+      "grc-0.js",
+      "hrv-0.js",
+      "hun-0.js",
+      "idn-0.js",
+      "irn-0.js",
+      "isr-0.js",
+      "jpn-1.js",
+      "kor-1.js",
+      "ltu-0.js",
+      "lva-0.js",
+      "nld-0.js",
+      "nor-0.js",
+      "pol-0.js",
+      "rou-1.js",
+      "rus-0.js",
+      "rus-1.js",
+      "spa-1.js",
+      "swe-1.js",
+      "tha-0.js",
+      "tur-0.js",
+      "ublock-badware.js",
+      "ublock-experimental.js",
+      "ublock-filters.js",
+      "ubol-tests.js",
+      "ukr-0.js",
+      "vie-1.js",
+      "adguard-mobile.js",
+      "adguard-spyware-url.js",
+      "alb-0.js",
+      "annoyances-ai.js",
+      "annoyances-cookies.js",
+      "annoyances-notifications.js",
+      "annoyances-others.js",
+      "annoyances-overlays.js",
+      "annoyances-social.js",
+      "annoyances-widgets.js",
+      "ara-0.js",
+      "bgr-0.js",
+      "chn-0.js",
+      "cze-0.js",
+      "deu-0.js",
+      "easylist.js",
+      "est-0.js",
+      "fin-0.js",
+      "fra-0.js",
+      "grc-0.js",
+      "hrv-0.js",
+      "hun-0.js",
+      "idn-0.js",
+      "ind-0.js",
+      "irn-0.js",
+      "isl-0.js",
+      "isr-0.js",
+      "ita-0.js",
+      "jpn-1.js",
+      "kor-1.js",
+      "ltu-0.js",
+      "lva-0.js",
+      "mkd-0.js",
+      "nld-0.js",
+      "nor-0.js",
+      "pol-0.js",
+      "rou-1.js",
+      "rus-0.js",
+      "rus-1.js",
+      "spa-0.js",
+      "spa-1.js",
+      "svn-0.js",
+      "swe-1.js",
+      "tha-0.js",
+      "tur-0.js",
+      "ublock-badware.js",
+      "ublock-experimental.js",
+      "ublock-filters.js",
+      "ubol-tests.js",
+      "ukr-0.js",
+      "vie-1.js",
+      "adthrive_abd.js",
+      "amazon_ads.js",
+      "amazon_apstag.js",
+      "chartbeat.js",
+      "doubleclick_instream_ad_status.js",
+      "fingerprint2.js",
+      "fingerprint3.js",
+      "google-analytics_analytics.js",
+      "google-analytics_cx_api.js",
+      "google-analytics_ga.js",
+      "google-ima.js",
+      "googlesyndication_adsbygoogle.js",
+      "googletagservices_gpt.js",
+      "hd-main.js",
+      "nitropay_ads.js",
+      "nobab2.js",
+      "noeval-silent.js",
+      "nofab.js",
+      "noop.js",
+      "outbrain-widget.js",
+      "popads.js",
+      "prebid-ads.js",
+      "scorecardresearch_beacon.js"
+    ],
+    "has_background": true,
+    "background_type": "service_worker",
+    "has_popup": true,
+    "has_content_scripts": false,
+    "content_script_count": 0,
+    "has_web_accessible_resources": true
+  },
+  "detected_api_usage": [
+    "tabs",
+    "storage",
+    "runtime",
+    "scripting"
+  ],
+  "derived_usage": [
+    "activeTab",
+    "runtime",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "missing_declared_permissions": [],
+  "evidence": {
+    "tabs": [
+      {
+        "file": "background.js",
+        "line": 131,
+        "code": "browser.tabs.update(tabId, { url });"
+      },
+      {
+        "file": "background.js",
+        "line": 133,
+        "code": "browser.tabs.reload(tabId);"
+      },
+      {
+        "file": "background.js",
+        "line": 164,
+        "code": "const tabs = await browser.tabs.query({ active: true, currentWindow: true });"
+      },
+      {
+        "file": "ext-utils.js",
+        "line": 44,
+        "code": "const tabs = await browser.tabs.query({"
+      },
+      {
+        "file": "ext-utils.js",
+        "line": 53,
+        "code": "browser.tabs.update(id, { active: true }),"
+      },
+      {
+        "file": "ext-utils.js",
+        "line": 64,
+        "code": "return browser.tabs.create({"
+      },
+      {
+        "file": "popup.js",
+        "line": 105,
+        "code": "browser.tabs.reload(currentTab.id);"
+      },
+      {
+        "file": "popup.js",
+        "line": 107,
+        "code": "browser.tabs.update(currentTab.id, { url: tabURL.href });"
+      },
+      {
+        "file": "popup.js",
+        "line": 298,
+        "code": "const [ tab ] = await browser.tabs.query({"
+      }
+    ],
+    "storage": [
+      {
+        "file": "ext.js",
+        "line": 54,
+        "code": "const bin = await browser.storage.local.get(key);"
+      },
+      {
+        "file": "ext.js",
+        "line": 63,
+        "code": "return browser.storage.local.set({ [key]: value });"
+      },
+      {
+        "file": "ext.js",
+        "line": 68,
+        "code": "return browser.storage.local.remove(keys);"
+      },
+      {
+        "file": "ext.js",
+        "line": 73,
+        "code": "if ( browser.storage.local.getKeys ) {"
+      },
+      {
+        "file": "ext.js",
+        "line": 74,
+        "code": "return browser.storage.local.getKeys();"
+      },
+      {
+        "file": "ext.js",
+        "line": 76,
+        "code": "const bin = await browser.storage.local.get(null);"
+      },
+      {
+        "file": "ext.js",
+        "line": 86,
+        "code": "const bin = await browser.storage.session.get(key);"
+      },
+      {
+        "file": "ext.js",
+        "line": 95,
+        "code": "return browser.storage.session.set({ [key]: value });"
+      },
+      {
+        "file": "ext.js",
+        "line": 100,
+        "code": "return browser.storage.session.remove(keys);"
+      },
+      {
+        "file": "ext.js",
+        "line": 105,
+        "code": "if ( browser.storage.session.getKeys ) {"
+      },
+      {
+        "file": "ext.js",
+        "line": 106,
+        "code": "return browser.storage.session.getKeys();"
+      },
+      {
+        "file": "ext.js",
+        "line": 108,
+        "code": "const bin = await browser.storage.session.get(null);"
+      },
+      {
+        "file": "ext.js",
+        "line": 115,
+        "code": "browser.storage.session.setAccessLevel(level);"
+      },
+      {
+        "file": "ext.js",
+        "line": 126,
+        "code": "const bin = await browser.storage.managed.get(key);"
+      },
+      {
+        "file": "filter-manager-ui.js",
+        "line": 475,
+        "code": "browser.storage.local.onChanged.addListener((changes, area) => {"
+      },
+      {
+        "file": "rw-dnr-editor.js",
+        "line": 52,
+        "code": "browser.storage.onChanged.addListener((changes, area) => {"
+      },
+      {
+        "file": "isolated-api.js",
+        "line": 92,
+        "code": "const bin = await chrome.storage.session.get(key);"
+      },
+      {
+        "file": "isolated-api.js",
+        "line": 100,
+        "code": "chrome.storage.session.set({ [key]: data });"
+      },
+      {
+        "file": "isolated-api.js",
+        "line": 107,
+        "code": "const bin = await chrome.storage.local.get(key);"
+      }
+    ],
+    "runtime": [
+      {
+        "file": "ext.js",
+        "line": 28,
+        "code": "export const runtime = browser.runtime;"
+      },
+      {
+        "file": "css-api.js",
+        "line": 26,
+        "code": "chrome.runtime.sendMessage({"
+      },
+      {
+        "file": "css-procedural-api.js",
+        "line": 613,
+        "code": "chrome.runtime.sendMessage({ what: 'removeCSS', css }).catch(( ) => { })"
+      },
+      {
+        "file": "css-procedural.js",
+        "line": 86,
+        "code": "self.ProceduralFiltererAPI = chrome.runtime.sendMessage({"
+      },
+      {
+        "file": "css-user-terminate.js",
+        "line": 28,
+        "code": "chrome.runtime.sendMessage({"
+      },
+      {
+        "file": "css-user.js",
+        "line": 27,
+        "code": "const details = await chrome.runtime.sendMessage({"
+      },
+      {
+        "file": "toolbar-icon.js",
+        "line": 23,
+        "code": "chrome.runtime.sendMessage({"
+      }
+    ],
+    "scripting": [
+      {
+        "file": "background.js",
+        "line": 167,
+        "code": "const results = await browser.scripting.executeScript({"
+      },
+      {
+        "file": "background.js",
+        "line": 236,
+        "code": "browser.scripting.insertCSS({"
+      },
+      {
+        "file": "background.js",
+        "line": 249,
+        "code": "browser.scripting.removeCSS({"
+      },
+      {
+        "file": "background.js",
+        "line": 287,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "background.js",
+        "line": 292,
+        "code": "ubolErr(`executeScript/${reason}`);"
+      },
+      {
+        "file": "background.js",
+        "line": 631,
+        "code": "if ( browser.scripting === undefined ) { return; }"
+      },
+      {
+        "file": "background.js",
+        "line": 632,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "background.js",
+        "line": 639,
+        "code": "if ( browser.scripting === undefined ) { return; }"
+      },
+      {
+        "file": "background.js",
+        "line": 640,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "filter-manager.js",
+        "line": 120,
+        "code": "return browser.scripting.executeScript({"
+      },
+      {
+        "file": "filter-manager.js",
+        "line": 130,
+        "code": "return browser.scripting.executeScript({"
+      },
+      {
+        "file": "filter-manager.js",
+        "line": 148,
+        "code": "browser.scripting.insertCSS({"
+      },
+      {
+        "file": "filter-manager.js",
+        "line": 160,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "filter-manager.js",
+        "line": 165,
+        "code": "ubolErr(`injectCustomFilters/executeScript/${reason}`);"
+      },
+      {
+        "file": "popup.js",
+        "line": 258,
+        "code": "if ( browser.scripting === undefined ) { return; }"
+      },
+      {
+        "file": "popup.js",
+        "line": 259,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "popup.js",
+        "line": 269,
+        "code": "if ( browser.scripting === undefined ) { return; }"
+      },
+      {
+        "file": "popup.js",
+        "line": 270,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "popup.js",
+        "line": 284,
+        "code": "if ( browser.scripting === undefined ) { return; }"
+      },
+      {
+        "file": "popup.js",
+        "line": 285,
+        "code": "browser.scripting.executeScript({"
+      },
+      {
+        "file": "scripting-manager.js",
+        "line": 369,
+        "code": "if ( browser.scripting === undefined ) { return false; }"
+      },
+      {
+        "file": "scripting-manager.js",
+        "line": 405,
+        "code": "await browser.scripting.unregisterContentScripts();"
+      },
+      {
+        "file": "scripting-manager.js",
+        "line": 413,
+        "code": "await browser.scripting.registerContentScripts(toAdd);"
+      },
+      {
+        "file": "scripting-manager.js",
+        "line": 429,
+        "code": "const scripts = await browser.scripting.getRegisteredContentScripts()"
+      }
+    ]
+  },
+  "risk_score": 5,
+  "risk_level": "Medium",
+  "reasons": [
+    "Permission 'declarativeNetRequest' was requested but not clearly supported by observed API usage.",
+    "Broad host permission '<all_urls>' increases potential privacy risk."
+  ],
+  "unused_permissions": [
+    "declarativeNetRequest"
+  ]
+}

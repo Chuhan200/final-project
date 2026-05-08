@@ -1,0 +1,933 @@
+{
+  "test_url": "https://www.youtube.com",
+  "extension_path": "C:\\Users\\10525\\Downloads\\uBOL-home-main\\uBOL-home-main\\chromium",
+  "extension_id": "eobidcfdboeccceanlnlgpcalonmcbfl",
+  "service_worker_url": "chrome-extension://eobidcfdboeccceanlnlgpcalonmcbfl/js/background.js",
+  "runtime_flags": {
+    "service_worker_present": true,
+    "popup_opened": true,
+    "page_changed": true,
+    "runtime_errors": []
+  },
+  "behavioral_signals": {
+    "message_like_activity_observed": false,
+    "script_execution_like_activity_observed": false,
+    "external_requests_observed": true,
+    "blocked_request_observed": true
+  },
+  "popup_result_text": null,
+  "network_logs": [
+    {
+      "url": "https://www.youtube.com/",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://i.ytimg.com/generate_204",
+      "host": "i.ytimg.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.m-kdov242FE.es5.O/am=AAAAEAAAAgk/d=1/br=1/rs=AGKMywHKw36cCBdaxM3t9mwuZEuVYidNcQ/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk?cb=ccb2",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/custom-elements-es5-adapter.vflset/custom-elements-es5-adapter.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/webcomponents-sd.vflset/webcomponents-sd.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/intersection-observer.min.vflset/intersection-observer.min.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/scheduler.vflset/scheduler.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/www-i18n-constants-en_US.vflset/www-i18n-constants.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/spf.vflset/spf.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/network.vflset/network.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=YouTube+Sans:wght@300..900&display=swap",
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/cssbin/www-main-desktop-home-page-skeleton.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/cssbin/www-onepick.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/ss/k=ytmainappweb.kevlar_base.MQBNQHf5bR4.L.B1.O/am=AAAAEAAEggk/d=0/br=1/rs=AGKMywHiatUDaswp9zG-3lGGtahvwRY8ag",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/cssbin/www-main-desktop-watch-page-skeleton.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/manifest.webmanifest",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=en",
+      "host": "accounts.google.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://accounts.google.com/InteractiveLogin?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=en&passive=true&service=youtube&uilel=3&dsh=S-449674604:1778266426134268",
+      "host": "accounts.google.com"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "host": "googleads.g.doubleclick.net"
+    },
+    {
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-449674604%3A1778266426134268&hl=en&passive=true&service=youtube&uilel=3&flowName=GlifWebSignIn&flowEntry=ServiceLogin&ifkv=AWa2PatEyZ1km4dl1vzDB1vXzcGMZIppLblnZvTWFl_4uou196q8lCfjfV1AspW_2_m4KeAn6-PA",
+      "host": "accounts.google.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/search/audio/failure.mp3",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/search/audio/no_input.mp3",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/search/audio/open.mp3",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/search/audio/success.mp3",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "chrome-extension://1ba5144a-8267-484d-b02c-fc1417e13b7e/web_accessible_resources/noop.txt",
+      "host": "1ba5144a-8267-484d-b02c-fc1417e13b7e"
+    },
+    {
+      "url": "https://www.google.com/js/th/dQfaJ02dFTmUn8lxeuLo0cdQCX95ouq_O2IH7MdXPXk.js",
+      "host": "www.google.com"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&ctier=L&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com"
+    },
+    {
+      "url": "chrome-extension://eobidcfdboeccceanlnlgpcalonmcbfl/web_accessible_resources/noop.txt",
+      "host": "eobidcfdboeccceanlnlgpcalonmcbfl"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/guide?prettyPrint=false",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtyaSyU1U4N5uyR9_6ITEWMJjgSVcXJQDczxP4rJR_yT6cn9uR5vfhZC-qlMdXfEBwCU0wg5MxxQkQt05rsVjvRq1xp7DQ&req_ts=1778266425&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU40Ncgr_VbePILZ0TcCzxoTNPqL3JQ",
+      "host": "www.google.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/youtubesans/v32/Qw38ZQNGEDjaO2m6tqIqX5E-AVS5_rSejo46_PCTRspJ0OosolrBEJL3HO_T7fE.woff2",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto:300italic,400italic,500italic,700italic",
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto+Mono:400",
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/feedback?prettyPrint=false",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&ctier=L&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com"
+    },
+    {
+      "url": "https://youtube.com/",
+      "host": "youtube.com"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/player_es6.vflset/en_US/base.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/www-player.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/search/v15/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/menu/v1/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/yt-logo-updated/v3/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.youtube.com/generate_204?2zQcqQ",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_outline/refresh/v1/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/chevron_down/v9/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/mic/v14/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/person_circle/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/overflow_vertical/v13/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/x/v11/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/location_pin/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.youtube.com/api/jnn/v1/GenerateIT",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&ctier=L&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.m-kdov242FE.es5.O/am=AAAAEAAAAgk/d=1/exm=kevlar_base_module,kevlar_base_sync_mod_chunk,kevlar_main_module/ed=1/br=1/rs=AGKMywHKw36cCBdaxM3t9mwuZEuVYidNcQ/m=QlbBce,De8mUc?cb=ccb2",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/home/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/shorts/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/subscriptions/v12/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.m-kdov242FE.es5.O/am=AAAAEAAAAgk/d=1/exm=De8mUc,QlbBce,kevlar_base_module,kevlar_base_sync_mod_chunk,kevlar_main_module/ed=1/br=1/rs=AGKMywHKw36cCBdaxM3t9mwuZEuVYidNcQ/m=yTIahe?cb=ccb2",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/player_es6.vflset/en_US/offline.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/player_es6.vflset/en_US/remote.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/player_es6.vflset/en_US/miniplayer.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://static.doubleclick.net/instream/ad_status.js",
+      "host": "static.doubleclick.net"
+    },
+    {
+      "url": "chrome-extension://1ba5144a-8267-484d-b02c-fc1417e13b7e/web_accessible_resources/doubleclick_instream_ad_status.js",
+      "host": "1ba5144a-8267-484d-b02c-fc1417e13b7e"
+    },
+    {
+      "url": "chrome-extension://eobidcfdboeccceanlnlgpcalonmcbfl/web_accessible_resources/doubleclick_instream_ad_status.js",
+      "host": "eobidcfdboeccceanlnlgpcalonmcbfl"
+    },
+    {
+      "url": "https://www.youtube.com/",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144_v2.png",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/add_circle/v6/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/add_circle/v6/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/alert_bubble/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/audio/v14/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/audio/v14/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/bag/v7/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/bag/v7/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/bell/v11/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/bell/v11/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/clapperboard/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/clapperboard/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/clock/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/clock/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/copy/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/creator_studio_red_logo/v2/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/download/v11/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/fashion/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/fashion/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/flag/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/flag/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/gaming/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/gaming/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/gear/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/gear/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/help_circle/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/history/v1/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/home/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/lightbulb/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/lightbulb/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/live/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/mic/v14/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/news/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/news/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/offline_no_content/v1/192px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/overflow_horizontal/v6/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/play_square_stack/v1/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/play_square_stack/v1/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/playlist/v5/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/podcast/v6/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/podcast/v6/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/search/v15/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/subscriptions/v12/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/thumb_up/v23/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/thumb_up/v23/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/trash_can/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/trash_can/v10/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/trending/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/trending/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/trophy/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/trophy/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/unplugged_logo/v2/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/video/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/video/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/video_camera_add/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_kids_round/v2/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_music/v2/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_round/v2/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/youtube_shorts/v11/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/youtube_shorts/v11/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/arrow_down/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/arrow_up/v3/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/pause/v9/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/play/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/play/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/share/v12/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/share/v12/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/text_bubble/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/text_bubble/v4/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/thumb_down/v25/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/thumb_down/v25/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/volume_max/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/volume_max/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/volume_mute/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/volume_mute/v2/24px.svg",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_outline/waveform/v1/24px.svg",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.gstatic.com/eureka/clank/145/cast_sender.js",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.youtube.com/",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://i.ytimg.com/generate_204",
+      "host": "i.ytimg.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.m-kdov242FE.es5.O/am=AAAAEAAAAgk/d=1/br=1/rs=AGKMywHKw36cCBdaxM3t9mwuZEuVYidNcQ/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk?cb=ccb2",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/custom-elements-es5-adapter.vflset/custom-elements-es5-adapter.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/webcomponents-sd.vflset/webcomponents-sd.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/intersection-observer.min.vflset/intersection-observer.min.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/scheduler.vflset/scheduler.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/www-i18n-constants-en_US.vflset/www-i18n-constants.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/spf.vflset/spf.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/jsbin/network.vflset/network.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=YouTube+Sans:wght@300..900&display=swap",
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/cssbin/www-main-desktop-home-page-skeleton-2x.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/cssbin/www-onepick-2x.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/ss/k=ytmainappweb.kevlar_base.MQBNQHf5bR4.L.B1.O/am=AAAAEAAEggk/d=0/br=1/rs=AGKMywHiatUDaswp9zG-3lGGtahvwRY8ag",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/manifest.webmanifest",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "host": "googleads.g.doubleclick.net"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&ctier=L&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com"
+    },
+    {
+      "url": "https://www.google.com/js/th/dQfaJ02dFTmUn8lxeuLo0cdQCX95ouq_O2IH7MdXPXk.js",
+      "host": "www.google.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/desktop/42939318/cssbin/www-main-desktop-watch-page-skeleton-2x.css",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/guide?prettyPrint=false",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtygXZ3GMLeDBkw2HwGHyksBWcCIFeNPXOiy-nSkX9GLIRhyjxuTbBPSfRqYN8Mfl42h8aVMxZepgnTplKAyMhQkY8q3Fg&req_ts=1778266429&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU4065QPlVF0f01uJL-2tOWCoOgYEtw",
+      "host": "www.google.com"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/youtubesans/v32/Qw38ZQNGEDjaO2m6tqIqX5E-AVS5_rSejo46_PCTRspJ0OosolrBEJL3HO_T7fE.woff2",
+      "host": "fonts.gstatic.com"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto:300italic,400italic,500italic,700italic",
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto+Mono:400",
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&ctier=L&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/feedback?prettyPrint=false",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144_v2.png",
+      "host": "www.gstatic.com"
+    },
+    {
+      "url": "https://www.youtube.com/generate_204?iBIAgw",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/api/jnn/v1/GenerateIT",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&ctier=L&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/player_es6.vflset/en_US/base.js",
+      "host": "www.youtube.com"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/8fb635c2/www-player.css",
+      "host": "www.youtube.com"
+    }
+  ],
+  "failed_requests": [
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtyaSyU1U4N5uyR9_6ITEWMJjgSVcXJQDczxP4rJR_yT6cn9uR5vfhZC-qlMdXfEBwCU0wg5MxxQkQt05rsVjvRq1xp7DQ&req_ts=1778266425&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU40Ncgr_VbePILZ0TcCzxoTNPqL3JQ",
+      "host": "www.google.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&ctier=L&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.youtube.com/generate_204?2zQcqQ",
+      "host": "www.youtube.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&ctier=L&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&ctier=L&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr4---sn-q4fl6nds.googlevideo.com/videoplayback?expire=4101181793&ei=CG4mP6B2ctn0IUjF8kFsLOx&ip=71.90.90.6&id=o-AFj4PdAFu3cwYP8JzNytfWBKqujfuz8hprKmODEueUiu8&itag=18&source=youtube&requiressl=yes&mh=X6&mm=535%2C96683%2C49636&mn=maTrL%2CygyvF%2Ccxw5q&ms=maTrL%2CygyvF%2Ccxw5q&mv=x&mvi=6&pl=12&initcwndbps=7028981&siu=6&spc=uhTzKGdGcWnJbJExlprUpI66hAQ0ewYiZczgoAdp5MIp&vprv=6&svpuc=6&mime=video%2Fmp4&ns=oXKsQtSaB5P0gofxG2wgbYPo&cnr=12&ratebypass=yes&dur=22077912&lmt=0516124275508143&mt=4101181793&fvip=3&c=WEB&txp=7028981&n=Dt7ZcAvxI38ZXRsO&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=sJGt9Mb3lPtTJ8RePHphjForfGenbLW4iqmmqkWbDtO4LKkXC_7GydFmU4Ylm8b9lCHkWbwg6ABr3Ibt5MaYEJ9Zz8PfzmXLm9uoLb2Ewoaj",
+      "host": "rr4---sn-q4fl6nds.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.youtube.com/",
+      "host": "www.youtube.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "host": "www.youtube.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "host": "www.youtube.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "host": "googleads.g.doubleclick.net",
+      "failure_text": "net::ERR_UNSAFE_REDIRECT"
+    },
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtygXZ3GMLeDBkw2HwGHyksBWcCIFeNPXOiy-nSkX9GLIRhyjxuTbBPSfRqYN8Mfl42h8aVMxZepgnTplKAyMhQkY8q3Fg&req_ts=1778266429&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU4065QPlVF0f01uJL-2tOWCoOgYEtw",
+      "host": "www.google.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&ctier=L&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.youtube.com/generate_204?iBIAgw",
+      "host": "www.youtube.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&ctier=L&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://rr3---sn-q4flrne6.googlevideo.com/videoplayback?expire=5904510892&ei=S0RauwzjlJMSMn_rQhAxCDA&ip=19.35.11.70&id=o-AFBxHoJvmwZAnfXrNse39700cPdChlVdoWKnCs3ut66v4&itag=18&source=youtube&requiressl=yes&mh=X6&mm=360%2C78795%2C05900&mn=GD9zw%2CFSbhd%2CwgUHr&ms=GD9zw%2CFSbhd%2CwgUHr&mv=V&mvi=2&pl=45&ctier=L&initcwndbps=0121556&siu=2&spc=GXaZVd05T8iRS7kIi9QNW0r4bGXbf2v92e2Qh0il7jYv&vprv=2&svpuc=2&mime=video%2Fmp4&ns=TAjxonlPsgVvU0bTesFRgl7e&cnr=45&ratebypass=yes&dur=20200992&lmt=4111859747618384&mt=5904510892&fvip=3&c=WEB&txp=0121556&n=JEluOkAzNcQF7wBj&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=25mp7YXKOqEHv0oekN7Qse0CVSX7LeEv534uoj4urE2p9rbV42QcLmOsyzgM-u8INgztSmcV8CwNNSmRp8p67DkKELzk5oHJiKjGhQhdJQlg",
+      "host": "rr3---sn-q4flrne6.googlevideo.com",
+      "failure_text": "net::ERR_ABORTED"
+    }
+  ],
+  "response_logs": [],
+  "ad_related_requests": [
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "host": "googleads.g.doubleclick.net"
+    },
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtyaSyU1U4N5uyR9_6ITEWMJjgSVcXJQDczxP4rJR_yT6cn9uR5vfhZC-qlMdXfEBwCU0wg5MxxQkQt05rsVjvRq1xp7DQ&req_ts=1778266425&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU40Ncgr_VbePILZ0TcCzxoTNPqL3JQ",
+      "host": "www.google.com"
+    },
+    {
+      "url": "https://static.doubleclick.net/instream/ad_status.js",
+      "host": "static.doubleclick.net"
+    },
+    {
+      "url": "chrome-extension://1ba5144a-8267-484d-b02c-fc1417e13b7e/web_accessible_resources/doubleclick_instream_ad_status.js",
+      "host": "1ba5144a-8267-484d-b02c-fc1417e13b7e"
+    },
+    {
+      "url": "chrome-extension://eobidcfdboeccceanlnlgpcalonmcbfl/web_accessible_resources/doubleclick_instream_ad_status.js",
+      "host": "eobidcfdboeccceanlnlgpcalonmcbfl"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "host": "googleads.g.doubleclick.net"
+    },
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtygXZ3GMLeDBkw2HwGHyksBWcCIFeNPXOiy-nSkX9GLIRhyjxuTbBPSfRqYN8Mfl42h8aVMxZepgnTplKAyMhQkY8q3Fg&req_ts=1778266429&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU4065QPlVF0f01uJL-2tOWCoOgYEtw",
+      "host": "www.google.com"
+    }
+  ],
+  "ad_related_failed_requests": [
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtyaSyU1U4N5uyR9_6ITEWMJjgSVcXJQDczxP4rJR_yT6cn9uR5vfhZC-qlMdXfEBwCU0wg5MxxQkQt05rsVjvRq1xp7DQ&req_ts=1778266425&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU40Ncgr_VbePILZ0TcCzxoTNPqL3JQ",
+      "host": "www.google.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "host": "googleads.g.doubleclick.net",
+      "failure_text": "net::ERR_UNSAFE_REDIRECT"
+    },
+    {
+      "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtygXZ3GMLeDBkw2HwGHyksBWcCIFeNPXOiy-nSkX9GLIRhyjxuTbBPSfRqYN8Mfl42h8aVMxZepgnTplKAyMhQkY8q3Fg&req_ts=1778266429&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU4065QPlVF0f01uJL-2tOWCoOgYEtw",
+      "host": "www.google.com",
+      "failure_text": "net::ERR_BLOCKED_BY_CLIENT"
+    }
+  ],
+  "blocked_by_client_console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    }
+  ]
+}

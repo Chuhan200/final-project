@@ -1,0 +1,73 @@
+{
+  "extension_name": "__MSG_extName__",
+  "extension_version": "2026.323.2044",
+  "manifest_version": 3,
+  "permissions": [
+    "activeTab",
+    "declarativeNetRequest",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "static_analysis": {
+    "detected_api_usage": [
+      "tabs",
+      "storage",
+      "runtime",
+      "scripting"
+    ],
+    "derived_usage": [
+      "activeTab",
+      "runtime",
+      "scripting",
+      "storage",
+      "tabs"
+    ],
+    "unused_permissions": [
+      "declarativeNetRequest"
+    ],
+    "missing_declared_permissions": [],
+    "risk_score": 5,
+    "risk_level": "Medium",
+    "key_reasons": [
+      "Permission 'declarativeNetRequest' was requested but not clearly supported by observed API usage.",
+      "Broad host permission '<all_urls>' increases potential privacy risk."
+    ],
+    "summary_flags": {
+      "has_unused_sensitive_permissions": false,
+      "has_missing_declared_permissions": false
+    }
+  },
+  "dynamic_analysis": {
+    "test_url": "https://www.youtube.com",
+    "service_worker_present": true,
+    "popup_opened": true,
+    "page_changed": true,
+    "runtime_errors_count": 0,
+    "message_activity": false,
+    "script_execution_activity": false,
+    "external_requests_observed": true,
+    "blocked_request_observed": true,
+    "total_requests_count": 185,
+    "failed_requests_count": 20,
+    "responses_count": 0,
+    "ad_related_requests_count": 7,
+    "ad_related_failed_requests_count": 3,
+    "blocked_by_client_console_count": 5,
+    "sample_hosts": [
+      "1ba5144a-8267-484d-b02c-fc1417e13b7e",
+      "accounts.google.com",
+      "eobidcfdboeccceanlnlgpcalonmcbfl",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "googleads.g.doubleclick.net",
+      "i.ytimg.com",
+      "rr3---sn-q4flrne6.googlevideo.com",
+      "rr4---sn-q4fl6nds.googlevideo.com",
+      "static.doubleclick.net"
+    ],
+    "popup_result_text": null
+  }
+}

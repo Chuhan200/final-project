@@ -1,0 +1,68 @@
+{
+  "extension_name": "Dark Reader",
+  "extension_version": "4.9.124",
+  "manifest_version": 3,
+  "permissions": [
+    "alarms",
+    "fontSettings",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "static_analysis": {
+    "detected_api_usage": [
+      "tabs",
+      "storage",
+      "runtime",
+      "scripting",
+      "contextMenus",
+      "alarms"
+    ],
+    "derived_usage": [
+      "activeTab",
+      "alarms",
+      "contextMenus",
+      "runtime",
+      "scripting",
+      "storage",
+      "tabs"
+    ],
+    "unused_permissions": [],
+    "missing_declared_permissions": [
+      "contextMenus",
+      "tabs"
+    ],
+    "risk_score": 3,
+    "risk_level": "Medium",
+    "key_reasons": [
+      "Broad host permission '*://*/*' increases potential privacy risk."
+    ],
+    "summary_flags": {
+      "has_unused_sensitive_permissions": false,
+      "has_missing_declared_permissions": true
+    }
+  },
+  "dynamic_analysis": {
+    "test_url": "https://www.wikipedia.org",
+    "service_worker_present": true,
+    "popup_opened": false,
+    "page_changed": true,
+    "runtime_errors_count": 1,
+    "message_activity": false,
+    "script_execution_activity": false,
+    "external_requests_observed": true,
+    "blocked_request_observed": false,
+    "total_requests_count": 18,
+    "failed_requests_count": 0,
+    "responses_count": 0,
+    "ad_related_requests_count": 0,
+    "ad_related_failed_requests_count": 0,
+    "blocked_by_client_console_count": 0,
+    "sample_hosts": [
+      "www.wikipedia.org"
+    ],
+    "popup_result_text": null
+  }
+}

@@ -1,0 +1,133 @@
+You are a browser extension privacy and security auditor.
+
+You are given a structured summary derived from:
+1. Static analysis of extension permissions and code evidence
+2. Dynamic analysis of runtime behavior during testing
+
+Your task is to produce a careful, evidence-based risk assessment.
+
+IMPORTANT RULES:
+- Base all conclusions strictly on the provided summary.
+- Do NOT assume capabilities that are not supported by declared permissions or observed behavior.
+- Distinguish clearly between:
+  (a) behavior caused by the extension
+  (b) behavior caused by the webpage itself
+- Observed network requests, failures, or ad-related traffic may originate from the webpage and should NOT be attributed to the extension unless explicitly supported by evidence.
+- Do NOT assume ad-blocking behavior unless there is clear evidence (e.g., request blocking rules, explicit blocking signals).
+- If evidence is ambiguous, explicitly state uncertainty instead of over-interpreting.
+
+Please evaluate:
+
+1. Permission Justification
+   - Are declared permissions supported by observed API usage or behavior?
+   - Are there permissions that appear excessive or unnecessary?
+
+2. Static vs Dynamic Consistency
+   - Does runtime behavior support or contradict static analysis findings?
+
+3. Over-privilege Risk
+   - Does the extension have more access than required (e.g., <all_urls>, scripting)?
+
+4. Behavioral Signals
+   Carefully assess whether there is evidence of:
+   - network request control (blocking/modifying)
+   - content injection or DOM modification
+   - script execution
+   - communication or messaging behavior
+   - suspicious or unexplained activity
+
+5. Functional Consistency
+   - Does the observed behavior appear consistent with a plausible benign function (e.g., UI modification, content enhancement, developer tools)?
+
+Return STRICT JSON with this schema:
+
+{
+  "overall_risk_level": "Low | Medium | High",
+  "confidence": 0.0,
+  "findings": [
+    "short finding 1",
+    "short finding 2"
+  ],
+  "explanation": "short paragraph",
+  "limitations": [
+    "limitation 1",
+    "limitation 2"
+  ]
+}
+
+Guidelines:
+- "Low": minimal permissions, behavior consistent, low risk signals
+- "Medium": broad permissions or partial uncertainty, but no strong malicious evidence
+- "High": strong indicators of misuse, unexplained behavior, or excessive control
+
+Be concise but precise. Avoid speculation.
+
+Here is the summary:
+{
+  "extension_name": "Dark Reader",
+  "extension_version": "4.9.124",
+  "manifest_version": 3,
+  "permissions": [
+    "alarms",
+    "fontSettings",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "static_analysis": {
+    "detected_api_usage": [
+      "tabs",
+      "storage",
+      "runtime",
+      "scripting",
+      "contextMenus",
+      "alarms"
+    ],
+    "derived_usage": [
+      "activeTab",
+      "alarms",
+      "contextMenus",
+      "runtime",
+      "scripting",
+      "storage",
+      "tabs"
+    ],
+    "unused_permissions": [],
+    "missing_declared_permissions": [
+      "contextMenus",
+      "tabs"
+    ],
+    "risk_score": 3,
+    "risk_level": "Medium",
+    "key_reasons": [
+      "Broad host permission '*://*/*' increases potential privacy risk."
+    ],
+    "summary_flags": {
+      "has_unused_sensitive_permissions": false,
+      "has_missing_declared_permissions": true
+    }
+  },
+  "dynamic_analysis": {
+    "test_url": "https://www.wikipedia.org",
+    "service_worker_present": true,
+    "popup_opened": false,
+    "page_changed": true,
+    "runtime_errors_count": 1,
+    "message_activity": false,
+    "script_execution_activity": false,
+    "external_requests_observed": true,
+    "blocked_request_observed": false,
+    "total_requests_count": 18,
+    "failed_requests_count": 0,
+    "responses_count": 0,
+    "ad_related_requests_count": 0,
+    "ad_related_failed_requests_count": 0,
+    "blocked_by_client_console_count": 0,
+    "sample_hosts": [
+      "www.wikipedia.org"
+    ],
+    "popup_result_text": null
+  }
+}
